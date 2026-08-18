@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Main Header Banner (Capsule Render API) -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=200&section=header&text=SATHOSHKUMAR S%20S&fontSize=42&fontColor=ffffff&desc=Full-Stack%20Developer%20|%20MERN%20Stack%20|%20Building%20Production-Ready%20Web%20Apps&descSize=16&descAlignY=70" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=200&section=header&text=SATHOSHKUMAR.S%20S&fontSize=42&fontColor=ffffff&desc=Full-Stack%20Developer%20|%20MERN%20Stack%20|%20Building%20Production-Ready%20Web%20Apps&descSize=16&descAlignY=70" width="100%" alt="Header Banner" />
 
   <br />
 
